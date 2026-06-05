@@ -1,0 +1,8 @@
+﻿  Application.cpp
+  Component.cpp
+  ECSFactory.cpp
+  Entity.cpp
+  System.cpp
+  World.cpp
+  正在生成代码...
+  ECS.vcxproj -> C:\Users\Firefly\source\repos\ECS\x64\Debug\ECS.exe

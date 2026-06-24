@@ -1,7 +1,7 @@
 #include "ECS.hpp"
 #include "ECSFactory.hpp"
 
-signed main() {
+int main() {
 	auto world = ECSFactory::CreateWorld();
 
 	auto e1 = ECSFactory::CreateEntity("John", 0, 0, 2, 2, 100, 5, world);
